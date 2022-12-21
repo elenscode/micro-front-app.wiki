@@ -1,6 +1,6 @@
 
-[Vue in Vue](https://stackoverflow.com/questions/68281259/vue-3-cli-with-webpack-module-federation-components-load-from-wrong-host 
-)
+[Vue in Vue](https://stackoverflow.com/questions/68281259/vue-3-cli-with-webpack-module-federation-components-load-from-wrong-host )
+
 [Vue Load Script optimization]
 (https://stackoverflow.com/questions/72450607/webpack-module-federation-error-scriptexternalloaderror-loading-script-failed)
 
